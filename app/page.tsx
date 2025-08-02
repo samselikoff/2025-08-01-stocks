@@ -1,7 +1,3 @@
-export default function Home() {
-  return (
-    <main>
-      <div>Hello world!</div>
-    </main>
-  );
+export default async function Home() {
+  return <p>Choose a stock</p>;
 }
